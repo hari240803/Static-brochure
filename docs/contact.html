@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | Brightpath Studio</title>
+  <meta name="description" content="Tell Brightpath Studio about your project.">
+  <link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html">Bright<span>path</span> Studio</a>
+      <nav class="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="pricing.html">Pricing</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <div class="page-title">
+      <div class="wrap">
+        <h1>Contact us</h1>
+        <p>Tell us about your project. We reply within one working day.</p>
+      </div>
+    </div>
+    <section class="section">
+      <div class="wrap">
+        <div class="error-summary" id="error-summary" role="alert" tabindex="-1" hidden>
+          <h2>There is a problem</h2>
+          <ul id="error-list"></ul>
+        </div>
+        <form id="contact-form" method="post" action="" novalidate>
+          <div class="field">
+            <label for="name">Your name</label>
+            <input type="text" id="name" name="name" autocomplete="name" required>
+          </div>
+          <div class="field">
+            <label for="email">Email address</label>
+            <input type="email" id="email" name="email" autocomplete="email" required>
+          </div>
+          <div class="field">
+            <label for="company">Company (optional)</label>
+            <input type="text" id="company" name="company" autocomplete="organization">
+          </div>
+          <div class="field">
+            <label for="budget">Budget</label>
+            <select id="budget" name="budget" required>
+              <option value="">Choose a range</option>
+              <option value="under-5k">Under €5,000</option>
+              <option value="5k-15k">€5,000 to €15,000</option>
+              <option value="15k-40k">€15,000 to €40,000</option>
+              <option value="over-40k">Over €40,000</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="message">Tell us about your project</label>
+            <span class="hint" id="message-hint">At least 20 characters.</span>
+            <textarea id="message" name="message" aria-describedby="message-hint" required></textarea>
+          </div>
+          <div class="field checkbox">
+            <label for="consent"><input type="checkbox" id="consent" name="consent" value="yes" required> I agree that Brightpath Studio may store these details to reply to me.</label>
+          </div>
+          <div class="honeypot" aria-hidden="true">
+            <label for="website">Leave this empty</label>
+            <input type="text" id="website" name="website" tabindex="-1" autocomplete="off">
+          </div>
+          <button class="btn" type="submit">Send message</button>
+        </form>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>Brightpath Studio, 14 Harbour Lane, Galway, Ireland. hello@brightpath.example</p>
+      <p>Brightpath Studio is a fictional company. This site exists only to test software.</p>
+    </div>
+  </footer>
+  <script src="js/config.js"></script>
+  <script src="js/site.js"></script>
+</body>
+</html>

@@ -1,0 +1,15 @@
+name = "brightpath-contact"
+main = "src/index.js"
+compatibility_date = "2025-09-01"
+
+[vars]
+# Production site. Overridden locally by `--var SITE_URL:...` in playwright.config.ts.
+SITE_URL = "https://hari240803.github.io/Static-brochure"
+
+# Replace the id after creating the namespace: `npx wrangler kv namespace create SUBMISSIONS`
+# (see README). Locally, wrangler dev simulates KV and ignores this id.
+[[kv_namespaces]]
+binding = "SUBMISSIONS"
+id = "200aa94bcdcc4679874fceacc7cfc376"
+
+# LOG_KEY is a secret: `npx wrangler secret put LOG_KEY` (never commit it).

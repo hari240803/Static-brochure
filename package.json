@@ -1,0 +1,20 @@
+{
+  "name": "brightpath-static-brochure",
+  "private": true,
+  "version": "1.0.0",
+  "description": "APP-01 test app: a static brochure site plus a contact-form Worker.",
+  "scripts": {
+    "serve": "http-server docs -p 8080 -a 127.0.0.1 -c-1",
+    "worker:dev": "wrangler dev --config worker/wrangler.toml --port 8787 --ip 127.0.0.1 --var SITE_URL:http://127.0.0.1:8080 --var LOG_KEY:local-test-key",
+    "worker:deploy": "wrangler deploy --config worker/wrangler.toml",
+    "test": "playwright test",
+    "test:live": "playwright test --config playwright.live.config.ts",
+    "report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.10.0",
+    "@playwright/test": "^1.55.0",
+    "http-server": "^14.1.1",
+    "wrangler": "^4.0.0"
+  }
+}

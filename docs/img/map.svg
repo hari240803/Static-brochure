@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="320" viewBox="0 0 640 320" role="img" aria-label="Simplified map of Galway harbour with the studio marked">
+  <rect width="640" height="320" fill="#eef2f7"/>
+  <path d="M0 230 C120 200 220 260 330 235 C430 212 520 250 640 225 L640 320 L0 320 Z" fill="#bcd4ee"/>
+  <text x="470" y="290" font-family="system-ui, sans-serif" font-size="16" fill="#3d5a80">Galway harbour</text>
+  <g stroke="#c9ced8" stroke-width="14" fill="none" stroke-linecap="round">
+    <path d="M40 60 L600 60"/>
+    <path d="M40 150 L600 150"/>
+    <path d="M160 20 L160 210"/>
+    <path d="M420 20 L420 210"/>
+  </g>
+  <text x="300" y="52" font-family="system-ui, sans-serif" font-size="13" fill="#5b6475">Dock Road</text>
+  <text x="240" y="142" font-family="system-ui, sans-serif" font-size="13" fill="#5b6475">Harbour Lane</text>
+  <circle cx="300" cy="150" r="14" fill="#1f5fd1"/>
+  <circle cx="300" cy="150" r="5" fill="#ffffff"/>
+  <text x="322" y="185" font-family="system-ui, sans-serif" font-size="15" font-weight="700" fill="#1d2433">Brightpath Studio, 14 Harbour Lane</text>
+</svg>
